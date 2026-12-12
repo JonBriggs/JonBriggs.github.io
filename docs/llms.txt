@@ -1,6 +1,6 @@
 # Jonathan Briggs
 
-> Jonathan Briggs is the Chief Technology and Innovation Officer at Eastside Preparatory School (Kirkland, WA), where he sits on the Senior Leadership Team, chairs the Academic Operations group, and sets the school's AI strategy with the Head of School and Board. He writes and speaks about how AI changes teaching and learning, builds the software behind the school's academic operations, and advises schools and companies working through questions about technology and learning.
+> Jonathan Briggs is the Chief Technology and Innovation Officer at Eastside Preparatory School (Kirkland, WA), where he sits on the Senior Leadership Team, chairs the Academic Operations group, and sets the school's AI strategy with the Head of School and Board. He writes and speaks about how AI changes teaching and learning, builds the software behind the school's academic operations, and takes on a small amount of outside advising for schools and companies: AI strategy and policy with heads and boards, the systems a school runs on, and learning spaces from makerspaces to classrooms. He was one of three educators who met weekly with Microsoft Education's product team as it built Study and Learn, its Copilot agent for students (Forbes, December 2026).
 
 He joined Eastside Prep in 2005 as its founding Director of Technology, after four years teaching math and physics at the Bentley School in California, and kept teaching for another ten years: more than two dozen courses across science, math, programming, and the social sciences, including Evolution of Society, created with Matt Delaney. He holds a B.A. in physics from Williams College.
 
@@ -54,7 +54,8 @@ Contact: Eastside Prep inquiries to jbriggs@eastsideprep.org; outside advising o
 
 ## Optional
 
-- [Interviews and podcasts](https://jbriggs.org/writing.html): Colleague AI conversations with Dr. Min Sun (2026); Insightful Questions, Eastside Prep's podcast (2025).
+- [Interviews and podcasts](https://jbriggs.org/writing.html): Think Critically: Purposeful Reflection on the Impacts of AI, a two-part Eastside Prep panel (2026); Colleague AI conversations with Dr. Min Sun (2026); Insightful Questions, Eastside Prep's podcast (2025).
+- [Microsoft Study and Learn Agent Teaches AI When to Hold Back](https://www.forbes.com/sites/rayravaglia/2026/12/10/microsoft-study-and-learn-agent-teaches-ai-when-to-hold-back/) (Forbes, December 2026): On Microsoft Education's Study and Learn agent, built with weekly input from three educators including Briggs.
 - [The Next Chapter for AI in Schools](https://www.geekwire.com/2025/the-next-chapter-for-ai-in-schools-navigating-a-new-era-with-caution-and-curiosity/) (GeekWire, 2025): Interview on AI in schools.
 - [Science Teachers with an 'Iron' Will](https://www.sfgate.com/education/article/san-francisco-science-teachers-with-an-iron-2742305.php) (San Francisco Chronicle, July 2004): The Exploratorium's Iron Science Teacher competition, from his years teaching physics.
 - [Earlier talks, 2012 to 2019](https://jbriggs.org/talks.html): Makerspaces, Arduinos, OpenSCAD, Canvas customization, real-world student projects, and designing school systems teachers adopt.
